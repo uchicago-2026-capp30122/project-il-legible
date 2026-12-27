@@ -72,6 +72,9 @@ def specific_name_changes(clean_name: str) -> str:
         "Angelica Cuellar": "Angie Cuellar",
         "Thomas Morrison": "Tom Morrison",
         "Lamont Robinson Jr": "Lamont Robinson",
+        "C Davidsmeyer": "Christopher Davidsmeyer",
+        "Napoleon III III": "Napoleon Harris",
+        "Daniel Ugaste": "Dan Ugaste",
     }
     if clean_name in names_to_change.keys():
         return names_to_change[clean_name]

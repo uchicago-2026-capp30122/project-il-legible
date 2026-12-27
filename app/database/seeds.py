@@ -106,7 +106,8 @@ def create_sponsors():
                     pct_bills_passed=float(row["pct_bills_passed"])
                     if row["pct_bills_passed"]
                     else None,
-                    first_donation_year=row["first_donation_year"]
+                    # CSV stores years as floats ("2019.0"); keep just "2019"
+                    first_donation_year=str(int(float(row["first_donation_year"])))
                     if row["first_donation_year"]
                     else None,
                     effectiveness_score=float(row["effectiveness_score"])
